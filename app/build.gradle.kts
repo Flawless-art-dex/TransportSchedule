@@ -17,7 +17,7 @@ android {
         versionName = "1.0"
         // Адрес REST API. Файл schedule.json лежит в assets и может быть выложен по этому адресу.
         // Должен заканчиваться на "/". Если сервер недоступен, приложение использует встроенное расписание.
-        buildConfigField("String", "BASE_URL", "\"https://raw.githubusercontent.com/Epachin/buspank/main/\"")
+        buildConfigField("String", "BASE_URL", "\"https://raw.githubusercontent.com/Flawless-art-dex/SPB-transport-data/refs/heads/main/\"")
     }
 
     buildTypes {
